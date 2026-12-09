@@ -1,0 +1,2 @@
+analysis,term,response_components,redundant_component,pillai_trace,approx_f,df1,df2,p_value
+grade_difference_in_allocation_change,school_level,change_immediate + change_short,change_long,0.037356783982677236,4.7925989038265016,2,247,0.009077605239108872

@@ -1,0 +1,21 @@
+"wave","choice","purpose","count","denominator","percent"
+"pretest","LL","Saving",529,836,63.2775119617225
+"posttest","LL","Saving",492,775,63.4838709677419
+"pretest","SS","Saving",307,494,62.1457489878542
+"posttest","SS","Saving",320,555,57.6576576576577
+"pretest","LL","Immediate consumption",92,836,11.0047846889952
+"posttest","LL","Immediate consumption",89,775,11.4838709677419
+"pretest","SS","Immediate consumption",75,494,15.1821862348178
+"posttest","SS","Immediate consumption",98,555,17.6576576576577
+"pretest","LL","Family support",84,836,10.0478468899522
+"posttest","LL","Family support",78,775,10.0645161290323
+"pretest","SS","Family support",35,494,7.08502024291498
+"posttest","SS","Family support",56,555,10.0900900900901
+"pretest","LL","Education investment",46,836,5.50239234449761
+"posttest","LL","Education investment",41,775,5.29032258064516
+"pretest","SS","Education investment",27,494,5.46558704453441
+"posttest","SS","Education investment",25,555,4.5045045045045
+"pretest","LL","Social sharing",85,836,10.1674641148325
+"posttest","LL","Social sharing",75,775,9.67741935483871
+"pretest","SS","Social sharing",50,494,10.1214574898785
+"posttest","SS","Social sharing",56,555,10.0900900900901

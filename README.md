@@ -2,6 +2,12 @@
 
 This repository contains de-identified public data, reproducible R analyses, result tables, and manuscript figures for two school-based studies of death-related education and intertemporal decision-making.
 
+## Updated analysis without age-based exclusions
+
+The [250/190-participant analysis](analysis/no-age-filter/) used the complete available original source data for analysis and retained all otherwise eligible records without applying an age cutoff in either study. Study 1 includes 250 participants by recorded grade (Grade 4, 124; Grade 8, 126). Study 2 includes 190 participants and 2,660 item-level responses. The update includes aggregate results, figures, and a results-check script.
+
+The repository-level data and reproduction commands below refer to the archived 230/184-participant release.
+
 ## Samples
 
 - **Study 1:** 230 participants. Grade 4 includes 104 participants aged 9–10; Grade 8 includes 126 participants, with observed ages 13–16.
