@@ -16,6 +16,6 @@ Pre–post changes are posttest minus pretest. Resource-allocation changes are p
 
 ## Reproducibility
 
-This update shares aggregate statistical outputs and figures. The full original source files and the expanded participant-level analysis inputs are held separately by the research team. The files in the repository's top-level `data/` directory correspond to the earlier 230/184-participant release and will produce those earlier results with the top-level analysis scripts.
+This release shares aggregate statistical outputs and figures. The research team holds the original source files and participant-level analysis inputs separately. They are not included in this release.
 
 From the repository root, run `Rscript analysis/no-age-filter/verify_results.R` to check the published sample counts, confidence intervals, p values, Holm adjustment, and selected aggregate results. Re-estimating the models requires the 250/190-participant analysis inputs.

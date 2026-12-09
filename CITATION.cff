@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite this repository when using the data or analysis code. Jin Zhang and Yangyang Jin contributed equally and share first authorship; Xiaotian Wang is the corresponding author."
-title: "Death Education Studies: De-identified Data and Analysis Materials"
+message: "Please cite this repository when using the results, figures, or verification code. Jin Zhang and Yangyang Jin contributed equally and share first authorship; Xiaotian Wang is the corresponding author."
+title: "Death Education Studies: Aggregate Results and Verification Materials"
 type: dataset
-date-released: 2026-08-21
+date-released: 2026-12-09
 authors:
   - family-names: "Zhang"
     given-names: "Jin"
@@ -14,7 +14,7 @@ contact:
   - family-names: "Wang"
     given-names: "Xiaotian"
 repository-code: "https://github.com/Jinz1341/Death-Education-Data"
-abstract: "De-identified participant-level data and reproducible analysis code for two school-based studies of death-related reflection, delay discounting, resource allocation across temporal accounts, subjective feeling of time passage, and stated resource-use intentions among school-aged youth."
+abstract: "Aggregate results, manuscript figures, and verification code for two school-based studies of death-related reflection, delay discounting, resource allocation across temporal accounts, subjective feeling of time passage, and stated resource-use intentions among school-aged youth. No participants were excluded on the basis of age."
 keywords:
   - death education
   - adolescence
